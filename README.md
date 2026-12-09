@@ -1,5 +1,4 @@
-## Code：
-仓库真正存放代码和文件的地方
+# Magic World
 #### Issues：
 项目的“问题追踪系统”，是“项目讨论区 + 任务列表”，包括 报告bug，记录待办事项
 #### Pull requests：
